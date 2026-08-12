@@ -12,7 +12,6 @@ Based in São Paulo, Brazil 🇧🇷
 
 - **Custom software development** — building web applications, internal tools, and integrations for businesses with complex operational needs
 - **AI engineering** — designing and integrating intelligent agents, LLM workflows, and AI-powered automation using the Anthropic API and other LLM providers
-- **Vibe coding** — rapidly prototyping and shipping full-stack products using AI-assisted development tools (Lovable, Replit, Base44, Google AI Studio, Claude Code)
 - **Architecture planning** — helping teams define the right stack, system structure, and technical roadmap before jumping into development
 - **Fiscal tech (Brazil)** — NF-e XML processing, NFS-e emission, and government portal automation for the Brazilian accounting sector
 
