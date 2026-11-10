@@ -1,6 +1,6 @@
 # Hey, I'm Yan 
 
-**Software Engineer & Solutions Architect · Founder of [CriArtiX](https://criartix.com)**
+**Software Analysis & Development Student at FIAP | Cloud Computing & AWS | Full-Stack AI Developer**
 
 I'm passionate about designing well-structured systems and building software that solves real business problems. Currently focused on architecture consulting, AI-powered automation, and developing my own products — while actively looking for opportunities to grow as a Solutions Architect or AI Engineer in a great team.
 
@@ -56,9 +56,6 @@ Architecture    UML · ERD · System Design · Multi-tenant patterns
 | Introduction to AI | Google / Coursera | ✅ Completed |
 | IBM AI Engineering Professional | IBM / Coursera | 🔄 In progress |
 | IBM Systems and Solutions Architect | IBM / Coursera | 🔄 In progress |
-| Building AI Agents and Agentic Workflows | IBM / Coursera | 🔄 In progress |
-| AWS Cloud Practitioner (CLF-02) | AWS / DIO | 🔄 In progress |
-| AWS Solutions Architect Associate | AWS | ⏳ Next |
-| Google Cloud Professional Architect | Google Cloud | ⏳ Planned |
+| AWS Solutions Architect Associate | AWS | 🔄 In progress 
 
 ---
