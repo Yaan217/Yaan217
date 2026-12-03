@@ -1,5 +1,5 @@
-# Hey, I'm Yan 
-** Estudante de Análise e Desenvolvimento de Sistemas (ADS) na FIAP, com bagagem prática em infraestrutura de TI, redes e criação de projetos web e automações com Python, Java, SQL, HTML, React, Next.js e Supabase **
+ 
+**Estudante de Análise e Desenvolvimento de Sistemas (ADS) na FIAP, com bagagem prática em infraestrutura de TI, redes e criação de projetos web e automações com Python, Java, SQL, HTML, React, Next.js e Supabase**
 
 Gosto de resolver problemas práticos, organizar processos e transformar ideias em soluções funcionais. Estou aprofundando meus conhecimentos em nuvem (AWS), desenvolvimento de software e ferramentas de IA.
 
