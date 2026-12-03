@@ -1,61 +1,8 @@
 # Hey, I'm Yan 
+** Estudante de Análise e Desenvolvimento de Sistemas (ADS) na FIAP, com bagagem prática em infraestrutura de TI, redes e criação de projetos web e automações com Python, Java, SQL, HTML, React, Next.js e Supabase **
 
-**Software Analysis & Development Student at FIAP | Cloud Computing & AWS | Full-Stack AI Developer**
+Gosto de resolver problemas práticos, organizar processos e transformar ideias em soluções funcionais. Estou aprofundando meus conhecimentos em nuvem (AWS), desenvolvimento de software e ferramentas de IA.
 
-I'm passionate about designing well-structured systems and building software that solves real business problems. Currently focused on architecture consulting, AI-powered automation, and developing my own products — while actively looking for opportunities to grow as a Solutions Architect or AI Engineer in a great team.
+Busco vagas de estágio em Desenvolvimento de Software, Cloud ou Inovação para aprender rápido e contribuir no dia a dia.
 
-Based in São Paulo, Brazil 🇧🇷
-
----
-
-## What I do
-
-- **Custom software development** — building web applications, internal tools, and integrations for businesses with complex operational needs
-- **AI engineering** — designing and integrating intelligent agents, LLM workflows, and AI-powered automation using the Anthropic API and other LLM providers
-- **Architecture planning** — helping teams define the right stack, system structure, and technical roadmap before jumping into development
-- **Fiscal tech (Brazil)** — NF-e XML processing, NFS-e emission, and government portal automation for the Brazilian accounting sector
-
----
-
-## Currently building
-
-**[Eazying](https://eazying.com)** *(entering beta)* — A white-label SaaS platform for freelancers and small agencies to centralize client communication, project delivery, and document management in a single branded portal.
-
-**[Mesquita OS](https://github.com/Yaan217/mesquita-os)** — An internal operational hub for an accounting firm managing ~100 graphic printing companies. Includes automated AI agents that access government portals, centralized NFS-e emission compliant with Brazil's 2026 Tax Reform, real-time multi-user dashboards, and AES-256 encrypted credential management.
-
-**[NF-e Reader](https://nf-e-reader.vercel.app)** — A production SaaS tool for Brazilian accountants to process and analyze fiscal XML documents across multiple client companies.
-
----
-
-## Featured projects
-
-**[Opervia — Travel Hub](https://github.com/Yaan217/opervia)** · [Live app ↗](https://opervia.lovable.app) — Full-stack travel agency management system built with Lovable. Features a complete financial module with revenue/expense/commission charts, PDF and Excel report exports, client and partner management, travel package catalog, an in-app AI agent that executes actions on user request, real-time internal chat, and a dashboard showing active and upcoming trips. Stack: React · TypeScript · Supabase · Tailwind CSS.
-
----
-
-## Tech stack
-
-```
-Frontend        React · TypeScript · Tailwind CSS
-Backend         Node.js · Express · REST APIs
-Database        Supabase (PostgreSQL) · RLS · Realtime
-AI & Agents     Anthropic API · LLM integration · Agentic workflows
-Automation      Playwright · n8n
-Vibe coding     Lovable · Replit · Base44 · Google AI Studio · Claude Code
-Cloud           AWS · Azure · Vercel
-Architecture    UML · ERD · System Design · Multi-tenant patterns
-```
-
----
-
-## Certifications
-
-| Certificate | Issuer | Status |
-|---|---|---|
-| Google AI Essentials (5 courses) | Google / Coursera | ✅ Completed |
-| Introduction to AI | Google / Coursera | ✅ Completed |
-| IBM AI Engineering Professional | IBM / Coursera | 🔄 In progress |
-| IBM Systems and Solutions Architect | IBM / Coursera | 🔄 In progress |
-| AWS Solutions Architect Associate | AWS | 🔄 In progress 
-
----
+Em andamento: Trilha AWS Solutions Architect – Associate, IBM AI Engineering (Coursera) e ADS na FIAP (início em 2027).
